@@ -1,5 +1,7 @@
 # Re-Model Intelligence portal frontend
 
+Re-Model is a global social impact agency. We create change through culture. We bring research, education and entertainment together. Re-Model Intelligence is the agency’s research and strategy platform.
+
 Start with the [main project README](../README.md) for the complete portal, API backend, academic context and licensing.
 
 This directory preserves the local `rmu-site` application layout: `app/`, `server/`, `worker/`, `public/`, `docs/`, `tests/` and `scripts/`. The backend implementation is at the repository root; `backend/` contains additional operator tools and links to that canonical implementation.

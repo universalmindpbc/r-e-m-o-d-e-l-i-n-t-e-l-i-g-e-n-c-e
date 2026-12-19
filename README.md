@@ -1,4 +1,12 @@
-# Re-Model Intelligence
+# Re-Model
+
+Re-Model is a global social impact agency. We create change through culture. We bring research, education and entertainment together.
+
+The [public wiki](https://rmu.universalmind.tv/read/) covers the agency’s services, team and case studies. [Entertainment](https://rmu.universalmind.tv/together/) presents Together, a 15-chapter exploration of how artists, fans and communities can shape a social impact strategy. [Critical Minerals](https://rmu.universalmind.tv/cm3/) examines the human impact of minerals, rare earths and AI infrastructure, including a proposed Australian data centre pilot.
+
+The [reading guide](https://rmu.universalmind.tv/llms.txt), [full text](https://rmu.universalmind.tv/llms-full.txt), [JSON](https://rmu.universalmind.tv/read/resources.json) and [XML site map](https://rmu.universalmind.tv/sitemap.xml) share the same agency material on RMU staging.
+
+## Re-Model Intelligence
 
 A research and strategy portal connecting observed evidence, reviewed analysis, network exploration and reporting.
 
