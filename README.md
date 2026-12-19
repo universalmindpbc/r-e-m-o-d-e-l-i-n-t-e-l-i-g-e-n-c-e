@@ -6,6 +6,13 @@ The [public wiki](https://rmu.universalmind.tv/read/) covers the agency’s serv
 
 The [reading guide](https://rmu.universalmind.tv/llms.txt), [full text](https://rmu.universalmind.tv/llms-full.txt), [JSON](https://rmu.universalmind.tv/read/resources.json) and [XML site map](https://rmu.universalmind.tv/sitemap.xml) share the same agency material on RMU staging.
 
+## Re-Model in Australia and the United States
+
+| Country | Registered company | Registration |
+| --- | --- | --- |
+| Australia | RE-MODEL UNIVERSE PTY LTD | [ABN 51 667 749 528](https://abr.business.gov.au/ABN/View?abn=51667749528) |
+| United States | RE-MODEL UNIVERSE, INC. | Delaware, USA |
+
 ## Re-Model Intelligence
 
 A research and strategy portal connecting observed evidence, reviewed analysis, network exploration and reporting.
